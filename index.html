@@ -183,6 +183,29 @@
     .status{margin-top:2px}
   }
 
+  /* client work — anonymous by policy, no names or logos */
+  .client-work{
+    display:grid;grid-template-columns:190px minmax(0,1fr);gap:36px;align-items:center;
+    border:1px solid var(--line);border-radius:24px;background:var(--card);
+    padding:34px;margin-top:20px;
+    transition:box-shadow .4s ease,background-color .3s ease,border-color .3s ease;
+  }
+  .client-work:hover{box-shadow:var(--hover-shadow)}
+  .client-count{padding-right:32px;border-right:1px solid var(--line)}
+  .client-count strong{display:block;font-size:clamp(52px,7vw,72px);line-height:.95;letter-spacing:-.055em;font-weight:800}
+  .client-count strong span{color:var(--accent)}
+  .client-count small{display:block;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .client-copy h3{margin:0;font-size:clamp(25px,4vw,32px);line-height:1.15;letter-spacing:-.03em;max-width:620px}
+  .client-copy > p{margin:14px 0 0;color:var(--muted);font-size:16.5px;max-width:640px}
+  .client-copy > p strong{color:var(--ink)}
+  .client-note{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .client-note b{color:var(--accent);font-weight:500}
+  @media(max-width:640px){
+    .client-work{grid-template-columns:1fr;gap:24px;padding:26px 22px;border-radius:20px}
+    .client-count{display:flex;align-items:center;gap:18px;padding:0 0 22px;border-right:0;border-bottom:1px solid var(--line)}
+    .client-count small{margin-top:0}
+  }
+
   /* upcoming */
   .upcoming{margin-top:20px;border:1px dashed var(--line);border-radius:18px;padding:8px 22px}
   .up{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -312,6 +335,30 @@
         <h4>Why I built this</h4>
         <p>Buying a frame online is usually guesswork. A product photo cannot tell you whether that frame will suit your shelf, your bedroom, or the exact corner you have in mind.</p>
         <p>So I&rsquo;m building an experience where customers can see the frame in their own home <strong>before ordering</strong> — and decide with confidence, not hope.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="client-work" aria-labelledby="client-work-h">
+    <div class="sec-head">
+      <h2 id="client-work-h">Client work</h2>
+      <p>Construction sector</p>
+    </div>
+
+    <article class="client-work" aria-labelledby="construction-websites-h">
+      <div class="client-count" aria-label="Two to three marketing websites built">
+        <strong>2<span>–</span>3</strong>
+        <small>Marketing websites built</small>
+      </div>
+      <div class="client-copy">
+        <h3 id="construction-websites-h">Marketing websites for two leading construction companies</h3>
+        <p>I have built marketing websites that help construction companies <strong>present their work clearly</strong> and reach the customers looking for it.</p>
+        <div class="tags">
+          <span class="tag">Marketing websites</span>
+          <span class="tag">Construction</span>
+          <span class="tag">Client work</span>
+        </div>
+        <p class="client-note"><b>●</b>&nbsp; Client names withheld due to policy</p>
       </div>
     </article>
   </section>
